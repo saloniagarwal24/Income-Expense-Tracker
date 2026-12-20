@@ -1,0 +1,215 @@
+/* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+header {
+    background-color: #b8d0ff;
+    border: 1px solid #3867d6;
+    border-radius: 8px;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Summary boxes */
+.summary-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-box {
+    text-align: center;
+    border: 1px solid;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.summary-box h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.summary-box p {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.income-box {
+    background-color: #d8f5d5;
+    border-color: #65a765;
+    color: #126319;
+}
+
+.expense-box {
+    background-color: #ffdddd;
+    border-color: #df7777;
+    color: #a51e1e;
+}
+
+.balance-box {
+    background-color: #dedcff;
+    border-color: #7770d8;
+    color: #202c9b;
+}
+
+/* Form section */
+.form-section,
+.history-section {
+    background-color: white;
+    border: 1px solid #999;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    padding: 20px;
+}
+
+.form-section h2,
+.history-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #7da7f5;
+    border-color: #3867d6;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3478df;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #245db5;
+}
+
+.error-message {
+    color: #c62828;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+/* Transaction table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #e5e5e5;
+}
+
+.income-text {
+    color: green;
+    font-weight: bold;
+}
+
+.expense-text {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.delete-button {
+    width: auto;
+    padding: 7px 12px;
+    background-color: #df3838;
+    font-size: 14px;
+}
+
+.delete-button:hover {
+    background-color: #ad2020;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #666;
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Small screen adjustments */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .form-section,
+    .history-section {
+        padding: 12px;
+    }
+
+    .summary-box p {
+        font-size: 24px;
+    }
+}
